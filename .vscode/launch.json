@@ -1,0 +1,16 @@
+{
+	"version": "0.2.0",
+	"configurations": [
+		{
+			"name": "Run / Debug Current Chapter",
+			"type": "lldb",
+			"request": "launch",
+			"program": "${fileDirname}/build/current_active_app",
+			"args": [],
+			"cwd": "${fileDirname}",
+			"terminal": "integrated",
+			"internalConsoleOptions": "neverOpen",
+			"preLaunchTask": "C++23: Build Current Chapter"
+		}
+	]
+}

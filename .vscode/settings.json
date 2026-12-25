@@ -1,0 +1,33 @@
+// 1. .vscode/settings.json（指定編輯器使用 Homebrew 內建的 clangd）
+{
+	// "clangd.path": "/opt/homebrew/opt/llvm/bin/clangd",
+	"clangd.path": "/usr/local/opt/llvm/bin/clangd",
+	"clangd.arguments": [
+		"--background-index",
+		"--header-insertion=never",
+		"--experimental-modules-support",
+		"--log=verbose"
+	],
+	"editor.inlayHints.enabled": "off",
+	"editor.formatOnSave": true,
+	"editor.fontSize": 17,
+	"workbench.colorTheme": "GitHub Dark",
+	// "editor.fontSize": 18,
+	"editor.lineHeight": 28,
+	"editor.semanticHighlighting.enabled": true,
+	"editor.bracketPairColorization.enabled": false,
+	"editor.renderLineHighlight": "line",
+	"editor.minimap.enabled": false,
+	"editor.fontFamily": "'JetBrains Mono', monospace",
+	"editor.fontLigatures": false,
+	"terminal.integrated.fontFamily": "JetBrains Mono",
+	"terminal.integrated.fontSize": 17,
+	// // c++ 補字
+	// "editor.quickSuggestions": {
+	// 	"other": "on",
+	// 	"comments": "on",
+	// 	"strings": "on"
+	// },
+	// "editor.suggestOnTriggerCharacters": true,
+	// "editor.wordBasedSuggestions": "allDocuments"
+}
