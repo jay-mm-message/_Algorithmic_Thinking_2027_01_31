@@ -2,4 +2,3 @@ CompileFlags:
   Add:
     - -std=c++23
     - -stdlib=libc++
-    - -fmodule-file=std=/tmp/cpp_modules/std.pcm
