@@ -2,16 +2,23 @@ import std;
 import Queue;
 import Stack;
 
+#include <cstdlib>
+
 using std::print;
 using std::println;
 
 void f() {
-  static int g_nVal = 5;g
+  static int g_nVal = 5;
   println(" {} ", g_nVal);
   ++g_nVal;
 }
 
 int main() {
+
+  int *p_nVal = (int *)malloc(sizeof(int));
+  *p_nVal = 100;
+  println(" *p_nVal: {} ", *p_nVal);
+  free(p_nVal);
 
   for (int t = 0; t < 5; ++t) {
     f();
