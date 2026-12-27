@@ -5,7 +5,17 @@ import Stack;
 using std::print;
 using std::println;
 
+void f() {
+  static int g_nVal = 5;g
+  println(" {} ", g_nVal);
+  ++g_nVal;
+}
+
 int main() {
+
+  for (int t = 0; t < 5; ++t) {
+    f();
+  }
   std::cout << "hello world" << std::endl;
 
   Queue queue;
