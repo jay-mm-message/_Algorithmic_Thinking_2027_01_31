@@ -17,7 +17,9 @@ int main() {
   int n, m;
   // storage waiting number of people
   cin >> n;
+  if (n > 100) return -1;
   cin >> m;
+  if (m > 100) return -1;
   //  scanf("%d %d", &n, &m);
   typedef vector<int>::iterator iter;
   for (iter it = lines.begin(); it != lines.begin() + n; ++it) {
@@ -40,11 +42,11 @@ int main() {
     //      min_idx = i;
     //    }
     //  }
-    --m;
     // printf("%d\n", lines[min_idx]);
     cout << *it_min << endl;
     // lines[min_idx] += 1;
     *it_min += 1;
+	--m;
   }
   return 0;
 }
